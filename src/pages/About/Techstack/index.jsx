@@ -1,144 +1,53 @@
 import { useState } from "react";
 import { Col, Row } from "react-bootstrap";
-import { AiFillHtml5 } from "react-icons/ai";
 import { GrMysql } from "react-icons/gr";
+import { DiReact, DiNodejs, DiPython } from "react-icons/di";
 import {
-  DiCss3,
-  DiReact,
-  DiNodejs,
-  DiMongodb,
-  DiPython,
-} from "react-icons/di";
-import {
+  SiUipath,
+  SiScikitlearn,
   SiJavascript,
   SiTypescript,
   SiPostgresql,
+  SiDotnet,
+  SiDocker,
 } from "react-icons/si";
-import styles from './styles.module.css';
+import styles from "./styles.module.css";
+
+const tecnologias = [
+  { nome: "UiPath RPA", Icone: SiUipath },
+  { nome: "Python", Icone: DiPython },
+  { nome: "Machine Learning", Icone: SiScikitlearn },
+  { nome: "JavaScript", Icone: SiJavascript },
+  { nome: "TypeScript", Icone: SiTypescript },
+  { nome: "React", Icone: DiReact },
+  { nome: "Node.js", Icone: DiNodejs },
+  { nome: ".NET", Icone: SiDotnet },
+  { nome: "MySQL", Icone: GrMysql },
+  { nome: "PostgreSQL", Icone: SiPostgresql },
+  { nome: "Docker", Icone: SiDocker },
+];
 
 function Techstack() {
   const [clickedTech, setClickedTech] = useState("");
 
   const handleIconClick = (techName) => {
-    if (clickedTech === techName) {
-      setClickedTech("");
-    } else {
-      setClickedTech(techName);
-    }
+    setClickedTech(clickedTech === techName ? "" : techName);
   };
 
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("HTML")}
-      >
-        <AiFillHtml5 />
-        {clickedTech === "HTML" && (
-          <div className={styles.techName}>{"HTML"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("CSS")}
-      >
-        <DiCss3 />
-        {clickedTech === "CSS" && (
-          <div className={styles.techName}>{"CSS"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("JavaScript")}
-      >
-        <SiJavascript />
-        {clickedTech === "JavaScript" && (
-          <div className={styles.techName}>{"JavaScript"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("TypeScript")}
-      >
-        <SiTypescript />
-        {clickedTech === "TypeScript" && (
-          <div className={styles.techName}>{"TypeScript"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("Python")}
-      >
-        <DiPython />
-        {clickedTech === "Python" && (
-          <div className={styles.techName}>{"Python"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("React")}
-      >
-        <DiReact />
-        {clickedTech === "React" && (
-          <div className={styles.techName}>{"React"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("Node.js")}
-      >
-        <DiNodejs />
-        {clickedTech === "Node.js" && (
-          <div className={styles.techName}>{"Node.js"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("MySQL")}
-      >
-        <GrMysql />
-        {clickedTech === "MySQL" && (
-          <div className={styles.techName}>{"MySQL"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("MongoDB")}
-      >
-        <DiMongodb />
-        {clickedTech === "MongoDB" && (
-          <div className={styles.techName}>{"MongoDB"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("PostgreSQL")}
-      >
-        <SiPostgresql />
-        {clickedTech === "PostgreSQL" && (
-          <div className={styles.techName}>{"PostgreSQL"}</div>
-        )}
-      </Col>
+      {tecnologias.map(({ nome, Icone }) => (
+        <Col
+          key={nome}
+          xs={4}
+          md={2}
+          className={styles.techIcons}
+          onClick={() => handleIconClick(nome)}
+        >
+          <Icone />
+          {clickedTech === nome && <div className={styles.techName}>{nome}</div>}
+        </Col>
+      ))}
     </Row>
   );
 }

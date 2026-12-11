@@ -28,7 +28,7 @@ function Home() {
 
               <h2 className={styles.mainJob}>
                 Desenvolvedor
-                <strong className={styles.mainName}> Full Stack </strong>
+                <strong className={styles.mainName}> RPA UiPath </strong>
               </h2>
 
               <div className={styles.heroType}>

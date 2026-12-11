@@ -1,84 +1,47 @@
 import { useState } from "react";
 import { Col, Row } from "react-bootstrap";
+import { AiFillGithub } from "react-icons/ai";
 import {
-  AiFillGithub,
-} from "react-icons/ai";
-import {
+  SiUipath,
   SiLinux,
   SiInsomnia,
   SiFigma,
+  SiJupyter,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
-import styles from './styles.module.css';
+import styles from "./styles.module.css";
+
+const ferramentas = [
+  { nome: "UiPath Studio", Icone: SiUipath },
+  { nome: "VS Code", Icone: VscVscode },
+  { nome: "GitHub", Icone: AiFillGithub },
+  { nome: "Insomnia", Icone: SiInsomnia },
+  { nome: "Jupyter", Icone: SiJupyter },
+  { nome: "Linux", Icone: SiLinux },
+  { nome: "Figma", Icone: SiFigma },
+];
 
 function Toolstack() {
-  const [clickedTech, setClickedTech] = useState("");
+  const [clickedTool, setClickedTool] = useState("");
 
   const handleIconClick = (toolName) => {
-    if (clickedTech === toolName) {
-      setClickedTech("");
-    } else {
-      setClickedTech(toolName);
-    }
+    setClickedTool(clickedTool === toolName ? "" : toolName);
   };
 
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("Linux")}
-      >
-        <SiLinux />
-        {clickedTech === "Linux" && (
-          <div className={styles.toolName}>{"Linux"}</div>
-        )}
-      </Col>
-      <Col 
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("VSCode")}
-      >
-        <VscVscode />
-        {clickedTech === "VSCode" && (
-          <div className={styles.toolName}>{"VSCode"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("Insomnia")}
-      >
-        <SiInsomnia />
-        {clickedTech === "Insomnia" && (
-          <div className={styles.toolName}>{"Insomnia"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("Github")}
-      >
-        <AiFillGithub />
-        {clickedTech === "Github" && (
-          <div className={styles.toolName}>{"Github"}</div>
-        )}
-      </Col>
-      <Col
-        xs={4}
-        md={2}
-        className={styles.techIcons}
-        onClick={() => handleIconClick("Figma")}
-      >
-        <SiFigma />
-        {clickedTech === "Figma" && (
-          <div className={styles.toolName}>{"Figma"}</div>
-        )}
-      </Col>
+      {ferramentas.map(({ nome, Icone }) => (
+        <Col
+          key={nome}
+          xs={4}
+          md={2}
+          className={styles.techIcons}
+          onClick={() => handleIconClick(nome)}
+        >
+          <Icone />
+          {clickedTool === nome && <div className={styles.toolName}>{nome}</div>}
+        </Col>
+      ))}
     </Row>
   );
 }
