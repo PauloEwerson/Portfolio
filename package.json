@@ -14,7 +14,6 @@
     "react": "^19.3.1",
     "react-bootstrap": "^2.10.10",
     "react-dom": "^19.3.1",
-    "react-github-calendar": "^5.0.9",
     "react-icons": "^5.7.0",
     "react-parallax-tilt": "^1.7.365",
     "react-pdf": "^11.1.0",

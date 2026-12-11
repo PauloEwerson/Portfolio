@@ -14,12 +14,7 @@ function Home() {
         <Container className={styles.homeContent}>
           <Row>
             <Col md={7} className={styles.homeHeader}>
-              <h1 className={styles.heroheading}>
-                Olá{" "}
-                <span className={styles.wave} role="img" aria-labelledby="wave">
-                  👋🏻
-                </span>
-              </h1>
+              <h1 className={styles.heroheading}>Olá,</h1>
 
               <h1 className={styles.heroHeadingName}>
                 EU SOU
@@ -30,6 +25,11 @@ function Home() {
                 Desenvolvedor
                 <strong className={styles.mainName}> RPA UiPath </strong>
               </h2>
+
+              <p className={styles.heroCredibility}>
+                Automação e Machine Learning no setor financeiro, com
+                certificação ANBIMA CPA-10.
+              </p>
 
               <div className={styles.heroType}>
                 <Type />

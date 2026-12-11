@@ -1,0 +1,43 @@
+.section {
+  justify-content: center;
+  padding-bottom: 40px;
+  text-align: left;
+}
+
+.item {
+  padding: 20px 28px;
+}
+
+.titulo {
+  font-size: 1.45em;
+  margin-bottom: 14px;
+}
+
+.lista {
+  padding-left: 20px;
+  line-height: 1.55;
+}
+
+.lista li {
+  margin-bottom: 8px;
+}
+
+.destaque {
+  border: 1px solid #4dbfa6;
+  border-radius: 8px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+  background-color: rgba(77, 191, 166, 0.08);
+}
+
+.destaque p {
+  margin-bottom: 0;
+  line-height: 1.55;
+}
+
+.certificacao {
+  color: #4dbfa6;
+  font-size: 1.25em;
+  font-weight: 700;
+  margin-bottom: 6px !important;
+}
