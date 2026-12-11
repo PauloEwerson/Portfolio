@@ -42,6 +42,7 @@ function NavBar() {
           <RiCodeView className={styles.elementsMenu}/>
         </Navbar.Brand>
         <Navbar.Toggle
+          className={styles.menuToggle}
           aria-controls="responsive-navbar-nav"
           onClick={() => {
             updateExpanded(expand ? false : "expanded");
@@ -49,7 +50,7 @@ function NavBar() {
         >
           <ImMenu className={styles.elementsMenu}/>
         </Navbar.Toggle>
-        <Navbar.Collapse id="responsive-navbar-nav">
+        <Navbar.Collapse id="responsive-navbar-nav" className={styles.menuCollapse}>
           <Nav className="ms-auto" defaultActiveKey="#home">
             <Nav.Item>
               <Nav.Link className={styles.navOptions} as={Link} to="/" onClick={() => updateExpanded(false)}>
