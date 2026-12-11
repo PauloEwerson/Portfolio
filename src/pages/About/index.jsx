@@ -38,7 +38,7 @@ function About() {
         </Row>
 
         <h1 className="project-heading">
-          Experiência <strong className="green">profissional</strong>
+          <strong className="green">Experiência</strong>
         </h1>
         <Experience />
 
@@ -48,7 +48,7 @@ function About() {
         <Education />
 
         <h1 className="project-heading">
-          Habilidades <strong className="green">profissionais</strong>
+          <strong className="green">Habilidades</strong>
         </h1>
         <Techstack />
 

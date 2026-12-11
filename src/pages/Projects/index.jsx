@@ -81,7 +81,7 @@ function Projects() {
       <Particle />
       <Container>
         <h1 className={styles.projectHeading}>
-          Projetos <strong className="green">profissionais</strong>
+          <strong className="green">Projetos</strong>
         </h1>
         <p>
           Projetos da minha atuação atual com automação, integração de APIs e

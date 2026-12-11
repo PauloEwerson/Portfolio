@@ -36,7 +36,7 @@ function MySelf() {
           </Col>
           <Col md={8} className={styles.homeAboutDescription}>
             <h1 style={{ fontSize: "2.6em" }}>
-              Apresentação <span className="green">profissional</span>
+              <span className="green">Apresentação</span>
             </h1>
             <p className={styles.homeAboutBody}>
               Trabalho como desenvolvedor de TI no{" "}
