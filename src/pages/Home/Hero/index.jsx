@@ -28,7 +28,7 @@ function Home() {
 
               <p className={styles.heroCredibility}>
                 Automação e Machine Learning no setor financeiro, com
-                certificação ANBIMA CPA-10.
+                certificação ANBIMA CPA.
               </p>
 
               <div className={styles.heroType}>

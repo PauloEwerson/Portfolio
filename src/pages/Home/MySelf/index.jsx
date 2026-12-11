@@ -47,12 +47,12 @@ function MySelf() {
               financeiro.
               <br />
               <br />
-              A certificação <b className="green">ANBIMA CPA-10</b> ajuda
-              nesse trabalho porque aproxima o desenvolvimento da realidade
-              do negócio: entender produtos, serviços e regras do sistema
-              financeiro facilita conversar com as áreas, interpretar
-              requisitos e desenhar automações aderentes a processos
-              regulados.
+              Possuo a certificação <b className="green">ANBIMA CPA</b>, e
+              ela é importante nesse trabalho porque aproxima o
+              desenvolvimento da realidade do negócio. Entender produtos,
+              serviços e regras do sistema financeiro facilita a comunicação
+              com as áreas, a interpretação dos requisitos e o desenho de
+              automações aderentes a processos regulados.
               <br />
               <br />
               Sou tecnólogo em Análise e Desenvolvimento de Sistemas e curso

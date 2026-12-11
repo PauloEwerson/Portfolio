@@ -6,5 +6,5 @@ test('renderiza a página inicial do portfólio', () => {
   render(<App />);
   expect(screen.getAllByText(/PAULO EWERSON/i)[0]).toBeInTheDocument();
   expect(screen.getByText(/RPA UiPath/i)).toBeInTheDocument();
-  expect(screen.getAllByText(/ANBIMA CPA-10/i).length).toBeGreaterThan(0);
+  expect(screen.getAllByText(/ANBIMA CPA/i).length).toBeGreaterThan(0);
 });

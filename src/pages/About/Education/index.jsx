@@ -24,13 +24,13 @@ function Education() {
       <Col md={6} className={styles.item}>
         <h2 className={styles.titulo}>Certificações</h2>
         <div className={styles.destaque}>
-          <p className={styles.certificacao}>ANBIMA CPA-10</p>
+          <p className={styles.certificacao}>ANBIMA CPA</p>
           <p>
-            Certificação do mercado financeiro obtida em 2025. No trabalho
-            de desenvolvimento, esse conhecimento ajuda a compreender
-            produtos, serviços e regras do sistema financeiro, o que
-            facilita o diálogo com as áreas de negócio e a construção de
-            automações aderentes a processos regulados.
+            Certificação do mercado financeiro, atualizada no novo modelo da
+            ANBIMA. Possuir essa certificação é importante no meu trabalho
+            porque o conhecimento de produtos, serviços e regras do sistema
+            financeiro facilita a comunicação com as áreas de negócio e a
+            construção de automações aderentes a processos regulados.
           </p>
         </div>
         <ul className={styles.lista}>
