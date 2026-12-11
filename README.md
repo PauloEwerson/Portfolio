@@ -1,4 +1,4 @@
-# Portfólio Pessoal — Paulo Ewerson
+# Portfólio Pessoal: Paulo Ewerson
 
 Olá! Sou desenvolvedor de TI no Sicredi Evolução, em João Pessoa/PB, atuando
 principalmente com automação inteligente com UiPath RPA, integração de APIs e
