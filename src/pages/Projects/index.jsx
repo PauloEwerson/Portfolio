@@ -7,6 +7,7 @@ import CEED from "../../Assets/Projects/ceed.png";
 import TFC from "../../Assets/Projects/TFC.png";
 import { SiUipath, SiScikitlearn } from "react-icons/si";
 import { TbScan } from "react-icons/tb";
+import { FaChartBar } from "react-icons/fa";
 import styles from "./styles.module.css";
 
 const projetosProfissionais = [
@@ -31,6 +32,14 @@ const projetosProfissionais = [
 ];
 
 const projetosAnteriores = [
+  {
+    icone: FaChartBar,
+    title: "Ranking de Recargas",
+    description:
+      "Sistema interno de acompanhamento de recargas de celulares pré-pagos em relação à meta mensal, com dashboard, ranking de vendedores, cadastro de operadores, importação de CSV e relatório. Versão completa com front-end em React, backend em PHP e banco MariaDB. A demonstração pública usa dados fictícios.",
+    ghLink: "https://github.com/PauloEwerson/controle_recargas",
+    demoLink: "https://controle-recargas-demo.netlify.app",
+  },
   {
     imgPath: PEDIDOS,
     title: "Controle de Pedidos",
