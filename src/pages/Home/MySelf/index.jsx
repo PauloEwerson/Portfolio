@@ -48,7 +48,7 @@ function MySelf() {
               <br />
               <br />
               Possuo a certificação <b className="green">ANBIMA CPA</b>, e
-              ela é importante nesse trabalho porque aproxima o
+              ela é importante porque aproxima o
               desenvolvimento da realidade do negócio. Entender produtos,
               serviços e regras do sistema financeiro facilita a comunicação
               com as áreas, a interpretação dos requisitos e o desenho de
