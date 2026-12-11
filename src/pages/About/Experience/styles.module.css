@@ -1,0 +1,35 @@
+.section {
+  justify-content: center;
+  padding-bottom: 40px;
+  text-align: left;
+}
+
+.item {
+  padding: 20px 28px;
+}
+
+.cargo {
+  font-size: 1.45em;
+  margin-bottom: 4px;
+}
+
+.empresa {
+  color: #4dbfa6;
+  font-size: 1.1em;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.periodo {
+  color: #cfcfcf;
+  margin-bottom: 12px;
+}
+
+.lista {
+  padding-left: 20px;
+  line-height: 1.55;
+}
+
+.lista li {
+  margin-bottom: 8px;
+}

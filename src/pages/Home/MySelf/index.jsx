@@ -1,82 +1,92 @@
 import React from "react";
-import styles from './styles.module.css';
+import styles from "./styles.module.css";
 import { Container, Row, Col } from "react-bootstrap";
 import myImg from "../../../Assets/perfil-image.png";
 import Tilt from "react-parallax-tilt";
-import {
-  AiFillGithub,
-} from "react-icons/ai";
+import { AiFillGithub, AiOutlineMail } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
 
-const mySelf = () => {
+const contatos = [
+  {
+    nome: "LinkedIn",
+    endereco: "https://www.linkedin.com/in/pauloewerson",
+    Icone: FaLinkedinIn,
+  },
+  {
+    nome: "E-mail",
+    endereco: "mailto:ewersonmrt@gmail.com",
+    Icone: AiOutlineMail,
+  },
+  {
+    nome: "GitHub",
+    endereco: "https://github.com/PauloEwerson",
+    Icone: AiFillGithub,
+  },
+];
+
+function MySelf() {
   return (
     <Container fluid className={styles.homeAboutSection} id="about">
       <Container>
         <Row>
-        <Col md={4} className={styles.myAvtar}>
+          <Col md={4} className={styles.myAvtar}>
             <Tilt>
-              <img src={myImg} className={styles.imgFluid} alt="avatar" />
+              <img src={myImg} className={styles.imgFluid} alt="Paulo Ewerson" />
             </Tilt>
           </Col>
           <Col md={8} className={styles.homeAboutDescription}>
             <h1 style={{ fontSize: "2.6em" }}>
-              Deixa eu <span className="green"> me apresentar </span> melhor
+              Apresentação <span className="green">profissional</span>
             </h1>
             <p className={styles.homeAboutBody}>
-              Sou apaixonado por programação e pela possibilidade de resolver problemas com ela.
-              (Além de ser a forma mais próxima de ter super poderes), eu acho... 🤷‍♂️
+              Trabalho como desenvolvedor de TI no{" "}
+              <b className="green">Sicredi Evolução</b>, em João Pessoa,
+              atuando principalmente com{" "}
+              <b className="green">automação de processos com UiPath RPA</b>,
+              integração de APIs e projetos de Machine Learning no setor
+              financeiro.
               <br />
               <br />
-              Trabalho como desenvolvedor de TI no <b className="green">Sicredi Evolução</b>, em
-              João Pessoa, atuando principalmente com{" "}
-              <i>
-                <b className="green">automação inteligente com UiPath RPA</b>
-              </i>
-              , integração de APIs e projetos de Machine Learning no setor financeiro.
+              Tenho certificação <b className="green">ANBIMA CPA-10</b>, que
+              reforça meu conhecimento do mercado financeiro e a atuação em
+              um ambiente bancário regulado.
               <br />
               <br />
-              Sou formado em Análise e Desenvolvimento de Sistemas e estou cursando
+              Sou tecnólogo em Análise e Desenvolvimento de Sistemas e curso
               pós-graduação em{" "}
-              <i>
-                <b className="green">Inteligência Artificial e Aprendizado de Máquina</b>
-              </i>{" "}
-              na PUC Minas.
-              <br />
-              <br />
-              No dia a dia, trabalho com <b className="green">UiPath</b>,{" "}
-              <b className="green">Python</b>, <b className="green">APIs REST</b> e{" "}
-              <b className="green">Machine Learning</b>, sem deixar de lado a base em
-              JavaScript e React construída ao longo da minha trajetória.
+              <b className="green">
+                Inteligência Artificial e Aprendizado de Máquina
+              </b>{" "}
+              na PUC Minas. No dia a dia, trabalho com UiPath, Python, APIs
+              REST e Machine Learning, com base também em JavaScript e React.
             </p>
           </Col>
         </Row>
         <Row>
           <Col md={12} className={styles.homeAboutSocial}>
-            <h1>ME ENCONTRE</h1>
+            <h1>Contato</h1>
             <p>
-            Sinta-se livre para <span className="green">se conectar </span>comigo
+              Você pode falar comigo pelo{" "}
+              <a href="mailto:ewersonmrt@gmail.com" className="green">
+                ewersonmrt@gmail.com
+              </a>{" "}
+              ou pelo LinkedIn.
             </p>
             <ul className={styles.homeAboutSocialLinks}>
-              <li className={styles.socialIcons}>
-                <a
-                  href="https://github.com/PauloEwerson"
-                  target="_blank"
-                  rel="noreferrer"
-                  className={styles.homeSocialIcons}
-                >
-                  <AiFillGithub />
-                </a>
-              </li>
-              <li className={styles.socialIcons}>
-                <a
-                  href="https://www.linkedin.com/in/PauloEwerson/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className={styles.homeSocialIcons}
-                >
-                  <FaLinkedinIn />
-                </a>
-              </li>
+              {contatos.map(({ nome, endereco, Icone }) => (
+                <li key={nome} className={styles.socialIcons}>
+                  <a
+                    href={endereco}
+                    target={endereco.startsWith("mailto:") ? undefined : "_blank"}
+                    rel="noreferrer"
+                    className={styles.homeSocialIcons}
+                    aria-label={nome}
+                    title={nome}
+                  >
+                    <Icone />
+                  </a>
+                </li>
+              ))}
             </ul>
           </Col>
         </Row>
@@ -85,4 +95,4 @@ const mySelf = () => {
   );
 }
 
-export default mySelf;
+export default MySelf;

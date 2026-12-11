@@ -41,3 +41,12 @@
   padding-right: 15px;
   padding-left: 15px;
 }
+
+.email {
+  color: white;
+  text-decoration: none;
+}
+
+.email:hover {
+  color: #4dbfa6;
+}
