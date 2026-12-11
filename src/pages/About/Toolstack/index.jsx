@@ -5,10 +5,10 @@ import {
 } from "react-icons/ai";
 import {
   SiLinux,
-  SiVisualstudiocode,
   SiInsomnia,
   SiFigma,
 } from "react-icons/si";
+import { VscVscode } from "react-icons/vsc";
 import styles from './styles.module.css';
 
 function Toolstack() {
@@ -41,7 +41,7 @@ function Toolstack() {
         className={styles.techIcons}
         onClick={() => handleIconClick("VSCode")}
       >
-        <SiVisualstudiocode />
+        <VscVscode />
         {clickedTech === "VSCode" && (
           <div className={styles.toolName}>{"VSCode"}</div>
         )}

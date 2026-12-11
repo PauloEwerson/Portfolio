@@ -8,46 +8,35 @@
     "github": "https://github.com/PauloEwerson"
   },
   "dependencies": {
-    "@testing-library/jest-dom": "^5.16.5",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
-    "bootstrap": "^5.2.2",
-    "netlify-cli": "^12.0.9",
-    "react": "^18.2.0",
-    "react-bootstrap": "^2.5.0",
-    "react-dom": "^18.2.0",
-    "react-github-calendar": "^3.4.0",
-    "react-icons": "^4.6.0",
-    "react-parallax-tilt": "^1.7.68",
-    "react-pdf": "^6.2.2",
-    "react-router-dom": "^6.4.2",
-    "react-scripts": "5.0.1",
-    "react-tsparticles": "^1.42.2",
-    "typewriter-effect": "^2.19.0",
-    "web-vitals": "^2.1.4"
+    "@tsparticles/react": "^4.6.0",
+    "@tsparticles/slim": "^4.6.0",
+    "bootstrap": "^5.3.9",
+    "react": "^19.3.1",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^19.3.1",
+    "react-github-calendar": "^5.0.9",
+    "react-icons": "^5.7.0",
+    "react-parallax-tilt": "^1.7.365",
+    "react-pdf": "^11.1.0",
+    "react-router-dom": "^7.18.7",
+    "typewriter-effect": "^3.3.0",
+    "web-vitals": "^6.2.3"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
   },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
+  "engines": {
+    "node": ">=22.12.0"
   },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.2.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
   }
 }

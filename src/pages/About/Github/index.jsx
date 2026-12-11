@@ -1,5 +1,5 @@
 import React from "react";
-import GitHubCalendar from "react-github-calendar";
+import { GitHubCalendar } from "react-github-calendar";
 import { Row } from "react-bootstrap";
 import styles from './styles.module.css';
 
@@ -13,7 +13,10 @@ function Github() {
         username="PauloEwerson"
         blockSize={15}
         blockMargin={5}
-        color="#c084f5"
+        colorScheme="dark"
+        theme={{
+          dark: ["#161b22", "#c084f5"],
+        }}
         fontSize={16}
       />
     </Row>
