@@ -60,3 +60,59 @@
 .heroCol {
   padding-bottom: 20;
 }
+@media (max-width: 767px) {
+  .heroSection {
+    padding-top: 70px !important;
+    padding-bottom: 10px !important;
+  }
+
+  .homeContent {
+    padding: 1.5rem 0.5rem 1rem !important;
+  }
+
+  .homeHeader {
+    padding-top: 0 !important;
+  }
+
+  .heroheading {
+    font-size: 1.8em !important;
+    padding-left: 0 !important;
+    margin-bottom: 8px;
+  }
+
+  .heroHeadingName {
+    font-size: 2em !important;
+    padding-left: 0 !important;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+
+  .mainJob {
+    padding-left: 0 !important;
+    font-size: 1.5em;
+    line-height: 1.3;
+  }
+
+  .heroCredibility {
+    padding-left: 0 !important;
+    margin-top: 14px;
+    font-size: 1.05em;
+    line-height: 1.45;
+  }
+
+  .heroType {
+    padding-left: 0 !important;
+    margin-top: 24px !important;
+    font-size: 1.35em !important;
+    min-height: 1.6em;
+  }
+
+  .heroCol {
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .heroCol img {
+    max-height: 260px !important;
+  }
+}

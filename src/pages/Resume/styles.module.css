@@ -16,3 +16,8 @@
   padding-bottom: 50px;
   justify-content: center;
 }
+@media (max-width: 767px) {
+  .resumeSction {
+    padding-top: 90px !important;
+  }
+}
