@@ -20,3 +20,11 @@
 .cardText {
   text-align: justify !important;
 }
+.cardIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0 10px;
+  font-size: 5em;
+  color: var(--green);
+}

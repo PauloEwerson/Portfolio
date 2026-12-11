@@ -27,25 +27,26 @@ const mySelf = () => {
               (Além de ser a forma mais próxima de ter super poderes), eu acho... 🤷‍♂️
               <br />
               <br />
-              Formado em Análise e Desenvolvimento de Sistemas,
-              onde minha área de interesse é a construção de novas &nbsp;
+              Trabalho como desenvolvedor de TI no <b className="green">Sicredi Evolução</b>, em
+              João Pessoa, atuando principalmente com{" "}
               <i>
-                <b className="green">Tecnologias Web e Produtos. </b>
+                <b className="green">automação inteligente com UiPath RPA</b>
               </i>
-              <br /> Além disso estou sempre em busca de novos conhecimentos.
+              , integração de APIs e projetos de Machine Learning no setor financeiro.
               <br />
               <br />
-              Quando possível, também aplico minha paixão pelo desenvolvimento de produtos com <b className="green">Node.js</b> e
+              Sou formado em Análise e Desenvolvimento de Sistemas e estou cursando
+              pós-graduação em{" "}
               <i>
-                <b className="green">
-                  {" "}
-                  frameworks Javascript modernas
-                </b>
-              </i>
-              &nbsp; como o
-              <i>
-                <b className="green"> React.js</b>
-              </i>
+                <b className="green">Inteligência Artificial e Aprendizado de Máquina</b>
+              </i>{" "}
+              na PUC Minas.
+              <br />
+              <br />
+              No dia a dia, trabalho com <b className="green">UiPath</b>,{" "}
+              <b className="green">Python</b>, <b className="green">APIs REST</b> e{" "}
+              <b className="green">Machine Learning</b>, sem deixar de lado a base em
+              JavaScript e React construída ao longo da minha trajetória.
             </p>
           </Col>
         </Row>

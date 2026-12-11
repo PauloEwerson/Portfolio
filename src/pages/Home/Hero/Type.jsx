@@ -6,13 +6,13 @@ function Type() {
     <Typewriter 
       options={{
         strings: [
+          "UiPath RPA",
+          "Python",
+          "APIs REST",
+          "Machine Learning",
           "JavaScript",
-          "Typescript",
-          "React JS",
-          "Node JS",
-          "Docker",
-          "MySQL",
-          "MongoDB",
+          "React",
+          "SQL",
         ],
         autoStart: true,
         loop: true,

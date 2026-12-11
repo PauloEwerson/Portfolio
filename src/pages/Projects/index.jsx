@@ -9,6 +9,8 @@ import CEED from "../../Assets/Projects/ceed.png";
 import TFC from "../../Assets/Projects/TFC.png";
 import npsMail from "../../Assets/Projects/npsMail.png";
 import Proffy from "../../Assets/Projects/Proffy.png";
+import { SiUipath, SiScikitlearn } from "react-icons/si";
+import { TbScan } from "react-icons/tb";
 import styles from './styles.module.css';
 
 function Projects() {
@@ -20,10 +22,35 @@ function Projects() {
           Meus <strong className="green">Projetos </strong>
         </h1>
         <p>
-          Aqui estão alguns projetos em que trabalhei.
+          Aqui estão alguns projetos em que trabalhei, dos mais recentes aos
+          desenvolvidos ao longo da minha trajetória.
         </p>
         <Row className={styles.row}>
-          
+
+          <Col md={4} className={styles.projectCard}>
+            <ProjectCard
+              icone={SiUipath}
+              title="Automação RPA com UiPath e APIs"
+              description="Automação de processos no setor financeiro com UiPath, utilizando REFramework, filas no Orchestrator e integração com APIs REST. O robô processa transações de forma estruturada, com tratamento de exceções, registros de execução e testes automatizados."
+            />
+          </Col>
+
+          <Col md={4} className={styles.projectCard}>
+            <ProjectCard
+              icone={TbScan}
+              title="Processamento de Documentos com OCR"
+              description="Robô RPA para processamento de documentos com OCR, com validação dos arquivos recebidos, organização das etapas de leitura e tratamento de exceções, reduzindo o trabalho manual de conferência e preparação de documentos."
+            />
+          </Col>
+
+          <Col md={4} className={styles.projectCard}>
+            <ProjectCard
+              icone={SiScikitlearn}
+              title="Machine Learning para Detecção de Fraude"
+              description="Pipeline de Machine Learning e MLOps em Python voltado à detecção de fraude no setor financeiro, com engenharia de features, modelos de classificação, seleção do melhor modelo e cuidados de governança e proteção de dados."
+            />
+          </Col>
+
           <Col md={4} className={styles.projectCard}>
             <ProjectCard
               imgPath={PEDIDOS}
