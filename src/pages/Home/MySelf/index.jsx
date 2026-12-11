@@ -47,9 +47,12 @@ function MySelf() {
               financeiro.
               <br />
               <br />
-              Tenho certificação <b className="green">ANBIMA CPA-10</b>, que
-              reforça meu conhecimento do mercado financeiro e a atuação em
-              um ambiente bancário regulado.
+              A certificação <b className="green">ANBIMA CPA-10</b> ajuda
+              nesse trabalho porque aproxima o desenvolvimento da realidade
+              do negócio: entender produtos, serviços e regras do sistema
+              financeiro facilita conversar com as áreas, interpretar
+              requisitos e desenhar automações aderentes a processos
+              regulados.
               <br />
               <br />
               Sou tecnólogo em Análise e Desenvolvimento de Sistemas e curso

@@ -26,10 +26,11 @@ function Education() {
         <div className={styles.destaque}>
           <p className={styles.certificacao}>ANBIMA CPA-10</p>
           <p>
-            Certificação do mercado financeiro obtida em 2025. Reforça o
-            conhecimento sobre produtos, serviços e o funcionamento do
-            sistema financeiro, com credibilidade para atuar em ambiente
-            bancário regulado.
+            Certificação do mercado financeiro obtida em 2025. No trabalho
+            de desenvolvimento, esse conhecimento ajuda a compreender
+            produtos, serviços e regras do sistema financeiro, o que
+            facilita o diálogo com as áreas de negócio e a construção de
+            automações aderentes a processos regulados.
           </p>
         </div>
         <ul className={styles.lista}>

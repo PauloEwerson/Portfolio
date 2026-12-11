@@ -23,8 +23,10 @@ function AboutCard() {
             Hoje sou desenvolvedor de TI no Sicredi Evolução, trabalhando
             principalmente com automação de processos com UiPath RPA,
             integração de APIs e Machine Learning no setor financeiro. A
-            certificação <b className="green">ANBIMA CPA-10</b> complementa
-            essa atuação com conhecimento do mercado financeiro.
+            certificação <b className="green">ANBIMA CPA-10</b> contribui
+            para entender melhor os produtos e as regras desse ambiente, o
+            que ajuda a traduzir necessidades das áreas de negócio em
+            automações e integrações bem desenhadas.
             <br />
             <br />
             Sou tecnólogo em Análise e Desenvolvimento de Sistemas pela
